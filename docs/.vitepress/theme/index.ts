@@ -1,0 +1,12 @@
+import DefaultTheme from 'vitepress/theme'
+import { h } from 'vue'
+import StudyTools from './StudyTools.vue'
+import Home from './Home.vue'
+import LearningDesk from './LearningDesk.vue'
+import Glossary from './Glossary.vue'
+import KnowledgeMap from './KnowledgeMap.vue'
+import Quiz from './Quiz.vue'
+import ModuleCheck from './ModuleCheck.vue'
+import Calculator from './Calculator.vue'
+import './style.css'
+export default {...DefaultTheme,Layout:()=>h(DefaultTheme.Layout,null,{'doc-after':()=>h(StudyTools)}),enhanceApp({app}:any){app.component('StudyHome',Home);app.component('LearningDesk',LearningDesk);app.component('Glossary',Glossary);app.component('KnowledgeMap',KnowledgeMap);app.component('Quiz',Quiz);app.component('ModuleCheck',ModuleCheck);app.component('Calculator',Calculator)}}

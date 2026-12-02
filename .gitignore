@@ -1,0 +1,9 @@
+node_modules/
+docs/.vitepress/dist/
+docs/.vitepress/cache/
+test-results/
+playwright-report/
+__pycache__/
+.DS_Store
+*.local
+.env*

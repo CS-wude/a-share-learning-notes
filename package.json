@@ -1,0 +1,31 @@
+{
+  "name": "a-share-learning-notes",
+  "version": "1.0.0",
+  "description": "A 股学习手册：基础、情绪、题材、筹码、连板与风险管理",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vitepress dev docs --host 127.0.0.1",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs --host 127.0.0.1 --port 4173",
+    "check": "python3 scripts/check_content.py && python3 experiments/promotion.py",
+    "test": "playwright test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "vitepress": "^1.6.4"
+  },
+  "dependencies": {
+    "vue": "3.5.46"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "overrides": {
+    "vite": "6.4.6"
+  }
+}

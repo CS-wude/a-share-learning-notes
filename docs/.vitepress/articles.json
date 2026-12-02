@@ -1,0 +1,386 @@
+[
+  {
+    "id": "basics/ownership",
+    "title": "股票、指数与 ETF",
+    "module": "市场基础与制度",
+    "group": "basics",
+    "path": "/learn/basics/ownership",
+    "summary": "股票是企业权益的一部分，指数是按规则计算的市场表现指标，ETF 是基金产品。"
+  },
+  {
+    "id": "basics/orders",
+    "title": "竞价、委托与成交",
+    "module": "市场基础与制度",
+    "group": "basics",
+    "path": "/learn/basics/orders",
+    "summary": "委托是提出交易条件，成交是买卖双方在规则下匹配成功。"
+  },
+  {
+    "id": "basics/rules",
+    "title": "板块规则、T+1 与涨跌幅",
+    "module": "市场基础与制度",
+    "group": "basics",
+    "path": "/learn/basics/rules",
+    "summary": "交易规则应按交易所、板块、证券类别和日期读取，不能把一个涨跌幅比例用于全部股票。"
+  },
+  {
+    "id": "basics/adjustment",
+    "title": "复权、分红与交易成本",
+    "module": "市场基础与制度",
+    "group": "basics",
+    "path": "/learn/basics/adjustment",
+    "summary": "除权除息会改变价格参照。"
+  },
+  {
+    "id": "industry/macro",
+    "title": "利率、流动性与市场环境",
+    "module": "宏观、需求与行业",
+    "group": "industry",
+    "path": "/learn/industry/macro",
+    "summary": "宏观影响通过融资成本、需求、汇率和折现率等路径传导，并非某个指标变化就必然推动股价同方向变化。"
+  },
+  {
+    "id": "industry/demand",
+    "title": "市场需求到订单、收入和利润",
+    "module": "宏观、需求与行业",
+    "group": "industry",
+    "path": "/learn/industry/demand",
+    "summary": "需求空间、企业订单、会计收入、利润和现金回款是不同阶段。"
+  },
+  {
+    "id": "industry/chain",
+    "title": "产业链、供需与行业周期",
+    "module": "宏观、需求与行业",
+    "group": "industry",
+    "path": "/learn/industry/chain",
+    "summary": "上游供给、中游制造、下游需求之间存在库存、合同和交付时滞。"
+  },
+  {
+    "id": "industry/position",
+    "title": "行业地位与交易地位",
+    "module": "宏观、需求与行业",
+    "group": "industry",
+    "path": "/learn/industry/position",
+    "summary": "行业地位来自份额、产品、成本、技术和客户等经营证据；交易地位来自某段行情里的领先程度、成交和带动关系。"
+  },
+  {
+    "id": "fundamentals/business",
+    "title": "商业模式与竞争优势",
+    "module": "公司、财务与估值",
+    "group": "fundamentals",
+    "path": "/learn/fundamentals/business",
+    "summary": "研究公司先回答谁付钱、为什么付钱、收入是否重复、成本随规模如何变化。"
+  },
+  {
+    "id": "fundamentals/statements",
+    "title": "三张报表与利润质量",
+    "module": "公司、财务与估值",
+    "group": "fundamentals",
+    "path": "/learn/fundamentals/statements",
+    "summary": "利润表描述一段时间的经营成果，资产负债表描述某个时点的资产与负债，现金流量表描述现金流动。"
+  },
+  {
+    "id": "fundamentals/valuation",
+    "title": "估值、预期差与安全边际",
+    "module": "公司、财务与估值",
+    "group": "fundamentals",
+    "path": "/learn/fundamentals/valuation",
+    "summary": "估值是对未来收益和风险的定价。"
+  },
+  {
+    "id": "fundamentals/redflags",
+    "title": "公告、治理与财务风险",
+    "module": "公司、财务与估值",
+    "group": "fundamentals",
+    "path": "/learn/fundamentals/redflags",
+    "summary": "公告是核实信息的重要入口，但也需要阅读约束条款、执行进度与风险。"
+  },
+  {
+    "id": "themes/catalyst",
+    "title": "题材、催化与证据链",
+    "module": "题材与板块",
+    "group": "themes",
+    "path": "/learn/themes/catalyst",
+    "summary": "题材是市场围绕事件或叙事组织交易的方式，行业是经营活动的分类。"
+  },
+  {
+    "id": "themes/strength",
+    "title": "板块强度、广度与持续性",
+    "module": "题材与板块",
+    "group": "themes",
+    "path": "/learn/themes/strength",
+    "summary": "板块强度同时包含领先股票、参与广度和持续时间。"
+  },
+  {
+    "id": "themes/rotation",
+    "title": "主线、支线、轮动与补涨",
+    "module": "题材与板块",
+    "group": "themes",
+    "path": "/learn/themes/rotation",
+    "summary": "主线和支线是相对某个窗口的行情描述。"
+  },
+  {
+    "id": "themes/expectation",
+    "title": "预期差、兑现与题材证伪",
+    "module": "题材与板块",
+    "group": "themes",
+    "path": "/learn/themes/expectation",
+    "summary": "股价反映的是参与者对未来的定价，事件落地的影响取决于此前预期和实际结果的差距。"
+  },
+  {
+    "id": "sentiment/breadth",
+    "title": "涨跌家数、赚钱与亏钱效应",
+    "module": "市场情绪",
+    "group": "sentiment",
+    "path": "/learn/sentiment/breadth",
+    "summary": "情绪不是一个能直接测量的统一变量，可以通过市场广度、强势股后续表现和损失扩散等代理来描述。"
+  },
+  {
+    "id": "sentiment/cycle",
+    "title": "冰点、修复、高潮与退潮",
+    "module": "市场情绪",
+    "group": "sentiment",
+    "path": "/learn/sentiment/cycle",
+    "summary": "情绪周期是交易者组织观察的模型，阶段名称没有统一标准，也不保证按固定顺序循环。"
+  },
+  {
+    "id": "sentiment/divergence",
+    "title": "分歧、一致与弱转强",
+    "module": "市场情绪",
+    "group": "sentiment",
+    "path": "/learn/sentiment/divergence",
+    "summary": "分歧常用来描述价格、成交或个股表现的不一致，一致描述同向交易较集中。"
+  },
+  {
+    "id": "sentiment/ladder",
+    "title": "连板梯队、晋级率与溢价",
+    "module": "市场情绪",
+    "group": "sentiment",
+    "path": "/learn/sentiment/ladder",
+    "summary": "梯队按连续收盘涨停的天数分组。"
+  },
+  {
+    "id": "leaders/leader",
+    "title": "龙头、先锋、中军与容量",
+    "module": "个股地位与龙头",
+    "group": "leaders",
+    "path": "/learn/leaders/leader",
+    "summary": "这些名称是市场习惯用语。"
+  },
+  {
+    "id": "leaders/follower",
+    "title": "跟风小弟与补涨候选",
+    "module": "个股地位与龙头",
+    "group": "leaders",
+    "path": "/learn/leaders/follower",
+    "summary": "跟风描述的是某段时间里较依赖板块或领先股票的表现，不是永久身份。"
+  },
+  {
+    "id": "leaders/oldleader",
+    "title": "老龙头、反抽与二波",
+    "module": "个股地位与龙头",
+    "group": "leaders",
+    "path": "/learn/leaders/oldleader",
+    "summary": "老龙头的历史辨识度可能使它受到再次关注，但新的上涨需要重新评价环境、催化、位置与成交。"
+  },
+  {
+    "id": "leaders/statuschips",
+    "title": "市场地位怎样影响筹码研究",
+    "module": "个股地位与龙头",
+    "group": "leaders",
+    "path": "/learn/leaders/statuschips",
+    "summary": "关注度、成交容量和持有者交易期限可能改变股票的成交方式，但不能仅凭地位判断谁持有多少筹码。"
+  },
+  {
+    "id": "chips/float",
+    "title": "总市值、流通盘与自由流通",
+    "module": "筹码与价格分布",
+    "group": "chips",
+    "path": "/learn/chips/float",
+    "summary": "总市值通常是股价乘总股数；流通市值使用流通股本；自由流通口径还可能剔除特定长期持有股份。"
+  },
+  {
+    "id": "chips/distribution",
+    "title": "票价分布、成交分布与筹码分布",
+    "module": "筹码与价格分布",
+    "group": "chips",
+    "path": "/learn/chips/distribution",
+    "summary": "票价分布可能指股票价格区间，也可能指成交量在不同价格上的分布，或软件估算的当前持仓成本。"
+  },
+  {
+    "id": "chips/overhang",
+    "title": "套牢盘、获利盘与成本锚定",
+    "module": "筹码与价格分布",
+    "group": "chips",
+    "path": "/learn/chips/overhang",
+    "summary": "套牢与获利要以真实持有成本和当前价格比较；公开行情通常只能构造代理。"
+  },
+  {
+    "id": "chips/unlock",
+    "title": "解禁、减持、质押与股东披露",
+    "module": "筹码与价格分布",
+    "group": "chips",
+    "path": "/learn/chips/unlock",
+    "summary": "解禁意味着股份满足流通条件，不等于当日全部卖出；减持计划、实际减持与后续结果也是不同事实。"
+  },
+  {
+    "id": "price/volume",
+    "title": "放量、缩量与量价位置",
+    "module": "量价、换手与股性",
+    "group": "price",
+    "path": "/learn/price/volume",
+    "summary": "放量和缩量必须相对某个基准。"
+  },
+  {
+    "id": "price/turnover",
+    "title": "换手充分：怎样成为可检验命题",
+    "module": "量价、换手与股性",
+    "group": "price",
+    "path": "/learn/price/turnover",
+    "summary": "换手率是一定期间成交量相对特定股本口径的比率。"
+  },
+  {
+    "id": "price/reversal",
+    "title": "放量冲高回落：洗盘还是出货",
+    "module": "量价、换手与股性",
+    "group": "price",
+    "path": "/learn/price/reversal",
+    "summary": "这个形态描述成交增加、价格先冲高再回落。"
+  },
+  {
+    "id": "price/character",
+    "title": "股性、涨停基因与连板基因",
+    "module": "量价、换手与股性",
+    "group": "price",
+    "path": "/learn/price/character",
+    "summary": "股性是对历史波动、成交和延续特征的概括；涨停基因、连板基因是俗语，不能把名称当成稳定概率。"
+  },
+  {
+    "id": "patterns/firstboard",
+    "title": "首板、打板、回封与成交",
+    "module": "连板与交易模式",
+    "group": "patterns",
+    "path": "/learn/patterns/firstboard",
+    "summary": "首板通常指此前未连续涨停、当日收盘涨停；打板是围绕涨停价格参与的交易说法。"
+  },
+  {
+    "id": "patterns/fourfive",
+    "title": "4 进 5、5 进 6与高位接力",
+    "module": "连板与交易模式",
+    "group": "patterns",
+    "path": "/learn/patterns/fourfive",
+    "summary": "4 进 5 是昨天四连板候选今天尝试第五个连续收盘涨停，5 进 6同理。"
+  },
+  {
+    "id": "patterns/counterpanic",
+    "title": "反核战法与恐慌修复",
+    "module": "连板与交易模式",
+    "group": "patterns",
+    "path": "/learn/patterns/counterpanic",
+    "summary": "反核通常指对恐慌急跌、极弱开盘或跌停后的修复进行反向交易，没有统一规则。"
+  },
+  {
+    "id": "patterns/rebound",
+    "title": "反包、断板修复与模式边界",
+    "module": "连板与交易模式",
+    "group": "patterns",
+    "path": "/learn/patterns/rebound",
+    "summary": "反包需要明确包住的是实体、振幅还是收盘位置；断板修复则指连板结束后出现一定程度恢复。"
+  },
+  {
+    "id": "risk/budget",
+    "title": "仓位与风险预算",
+    "module": "风险、纪律与心理",
+    "group": "risk",
+    "path": "/learn/risk/budget",
+    "summary": "仓位是资金暴露，风险预算是为潜在损失设置的约束。"
+  },
+  {
+    "id": "risk/diversification",
+    "title": "相关性、分散与集中风险",
+    "module": "风险、纪律与心理",
+    "group": "risk",
+    "path": "/learn/risk/diversification",
+    "summary": "分散应看共同风险来源，不只看股票数量。"
+  },
+  {
+    "id": "risk/drawdown",
+    "title": "回撤、止损与本金保护",
+    "module": "风险、纪律与心理",
+    "group": "risk",
+    "path": "/learn/risk/drawdown",
+    "summary": "回撤是从历史净值高点到随后低点的下降。"
+  },
+  {
+    "id": "risk/discipline",
+    "title": "交易纪律、自律与认知偏差",
+    "module": "风险、纪律与心理",
+    "group": "risk",
+    "path": "/learn/risk/discipline",
+    "summary": "自律是按事先定义且经过审视的规则执行，而非机械坚持一个失效想法。"
+  },
+  {
+    "id": "system/system",
+    "title": "交易系统：环境、入场、失效和退出",
+    "module": "交易系统与验证",
+    "group": "system",
+    "path": "/learn/system/system",
+    "summary": "交易系统是一组能提前说明、重复执行和评价的规则，包含适用市场、候选池、信息时点、入场、失效、仓位、退出和暂停条件。"
+  },
+  {
+    "id": "system/expectancy",
+    "title": "胜率、盈亏比与期望值",
+    "module": "交易系统与验证",
+    "group": "system",
+    "path": "/learn/system/expectancy",
+    "summary": "净期望可写为胜率×平均盈利减去败率×平均亏损；若盈利与亏损已经扣费，不再重复扣费。"
+  },
+  {
+    "id": "system/bias",
+    "title": "未来函数、幸存者偏差与过拟合",
+    "module": "交易系统与验证",
+    "group": "system",
+    "path": "/learn/system/bias",
+    "summary": "未来函数是使用决策当时还不知道的信息；幸存者偏差遗漏消失或失败样本；过拟合则可能来自在同一历史数据上反复挑规则。"
+  },
+  {
+    "id": "system/execution",
+    "title": "回测中的成交、成本与容量",
+    "module": "交易系统与验证",
+    "group": "system",
+    "path": "/learn/system/execution",
+    "summary": "回测需要模拟可执行交易，除了行情还要处理交易制度、持仓可卖数量、涨跌停、停牌、滑点、费用和资金约束。"
+  },
+  {
+    "id": "practice/review",
+    "title": "盘前、盘后与周月复盘",
+    "module": "复盘、案例与持续学习",
+    "group": "practice",
+    "path": "/learn/practice/review",
+    "summary": "盘前写候选假设与失效，盘后核对事实和执行，周月复盘检查规则表现与风险。"
+  },
+  {
+    "id": "practice/attribution",
+    "title": "收益归因与基准比较",
+    "module": "复盘、案例与持续学习",
+    "group": "practice",
+    "path": "/learn/practice/attribution",
+    "summary": "盈利可能来自市场整体上涨、行业暴露、风险承担、策略规则或偶然性。"
+  },
+  {
+    "id": "practice/research",
+    "title": "信息检索、来源与反证",
+    "module": "复盘、案例与持续学习",
+    "group": "practice",
+    "path": "/learn/practice/research",
+    "summary": "研究按原始公告、规则、数据文档、论文、项目和社区观点分别取证。"
+  },
+  {
+    "id": "practice/roadmap",
+    "title": "从学习到模拟：何时修改系统",
+    "module": "复盘、案例与持续学习",
+    "group": "practice",
+    "path": "/learn/practice/roadmap",
+    "summary": "知识理解、模拟验证和真实执行是不同阶段。"
+  }
+]

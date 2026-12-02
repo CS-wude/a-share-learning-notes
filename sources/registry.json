@@ -1,0 +1,154 @@
+[
+  {
+    "id": "S1",
+    "title": "股票基础：Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks",
+    "scope": "官方投教；用于所有权和产品基础，不用于 A 股制度。",
+    "reviewed": "2026-12-02",
+    "verification": "网页/项目说明核查；不代表运行或策略验证"
+  },
+  {
+    "id": "S2",
+    "title": "上交所交易规则（2026 年修订）",
+    "url": "https://www.sse.com.cn/lawandrules/sselawsrules2025/stocks/exchange/c/c_20260424_10816482.shtml",
+    "scope": "规则原文入口；2026-07-06 生效，部分条款继续暂缓实施。仅适用其规定范围。",
+    "reviewed": "2026-12-02",
+    "verification": "网页/项目说明核查；不代表运行或策略验证"
+  },
+  {
+    "id": "S3",
+    "title": "巨潮资讯：公司披露检索入口",
+    "url": "https://www.cninfo.com.cn/",
+    "scope": "公告检索入口；本版没有据此声称核验任何具体公司。",
+    "reviewed": "2026-12-02",
+    "verification": "网页/项目说明核查；不代表运行或策略验证"
+  },
+  {
+    "id": "S4",
+    "title": "SEC：财务报表入门",
+    "url": "https://www.sec.gov/about/reports-publications/investorpubsbegfinstmtguide",
+    "scope": "财报基本概念；具体会计准则、估值与行业判断需另行核查。",
+    "reviewed": "2026-12-02",
+    "verification": "网页/项目说明核查；不代表运行或策略验证"
+  },
+  {
+    "id": "S5",
+    "title": "中国投资者网：投教与风险资料入口",
+    "url": "https://www.investor.org.cn/",
+    "scope": "通用投教检索入口，不是短线模式收益的实证证据。",
+    "reviewed": "2026-12-02",
+    "verification": "网页/项目说明核查；不代表运行或策略验证"
+  },
+  {
+    "id": "S6",
+    "title": "Investor.gov：分散投资",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/diversification",
+    "scope": "分散概念；无法消除市场风险。",
+    "reviewed": "2026-12-02",
+    "verification": "网页/项目说明核查；不代表运行或策略验证"
+  },
+  {
+    "id": "S7",
+    "title": "Investor.gov：资产配置与分散",
+    "url": "https://www.investor.gov/introduction-investing/getting-started/asset-allocation",
+    "scope": "风险和投资目标基础；不提供本人的仓位建议。",
+    "reviewed": "2026-12-02",
+    "verification": "网页/项目说明核查；不代表运行或策略验证"
+  },
+  {
+    "id": "S8",
+    "title": "Bailey 等：The Probability of Backtest Overfitting",
+    "url": "https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf",
+    "scope": "2015 年论文版本；用于多重试验与过拟合讨论，不证明任何短线模式有效。",
+    "reviewed": "2026-12-02",
+    "verification": "网页/项目说明核查；不代表运行或策略验证"
+  },
+  {
+    "id": "S9",
+    "title": "backtesting.py 官方仓库",
+    "url": "https://github.com/kernc/backtesting.py",
+    "scope": "回测工具参考；未运行该框架，A 股成交制度需要另行建模。",
+    "reviewed": "2026-12-02",
+    "verification": "网页/项目说明核查；不代表运行或策略验证"
+  },
+  {
+    "id": "S10",
+    "title": "AKShare 官方仓库",
+    "url": "https://github.com/akfamily/akshare",
+    "scope": "数据工具候选；研究用途、接口稳定性与上游数据条款需核对。",
+    "reviewed": "2026-12-02",
+    "verification": "网页/项目说明核查；不代表运行或策略验证"
+  },
+  {
+    "id": "S11",
+    "title": "Qlib 官方仓库",
+    "url": "https://github.com/microsoft/qlib",
+    "scope": "进阶研究参考；本项目未集成或运行。",
+    "reviewed": "2026-12-02",
+    "verification": "网页/项目说明核查；不代表运行或策略验证"
+  },
+  {
+    "id": "S12",
+    "title": "中文量化资源索引",
+    "url": "https://github.com/thuquant/awesome-quant",
+    "scope": "发现资料的导航，不作收益或安全性背书。",
+    "reviewed": "2026-12-02",
+    "verification": "网页/项目说明核查；不代表运行或策略验证"
+  },
+  {
+    "id": "S13",
+    "title": "全球量化资源索引",
+    "url": "https://github.com/wilsonfreitas/awesome-quant",
+    "scope": "拓展导航；逐项核查内容及许可。",
+    "reviewed": "2026-12-02",
+    "verification": "网页/项目说明核查；不代表运行或策略验证"
+  },
+  {
+    "id": "S14",
+    "title": "vibe-astock 复盘工作台",
+    "url": "https://github.com/simonlin1212/vibe-astock",
+    "scope": "参考复盘组织；未运行项目，也未验证收益或数据准确性。",
+    "reviewed": "2026-12-02",
+    "verification": "网页/项目说明核查；不代表运行或策略验证"
+  },
+  {
+    "id": "S15",
+    "title": "VitePress 本地搜索",
+    "url": "https://vitepress.dev/reference/default-theme-search",
+    "scope": "学习站技术依据。",
+    "reviewed": "2026-12-02",
+    "verification": "网页/项目说明核查；不代表运行或策略验证"
+  },
+  {
+    "id": "S16",
+    "title": "VitePress 部署",
+    "url": "https://vitepress.dev/guide/deploy",
+    "scope": "学习站技术依据。",
+    "reviewed": "2026-12-02",
+    "verification": "网页/项目说明核查；不代表运行或策略验证"
+  },
+  {
+    "id": "S17",
+    "title": "GitHub Pages 说明",
+    "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages",
+    "scope": "静态托管说明。",
+    "reviewed": "2026-12-02",
+    "verification": "网页/项目说明核查；不代表运行或策略验证"
+  },
+  {
+    "id": "S18",
+    "title": "深交所投资者教育",
+    "url": "https://investor.szse.cn/",
+    "scope": "深市规则与投教入口；本轮访问受限，未据此摘录具体条款。具体数值须另行打开当期规则核对。",
+    "reviewed": "2026-12-02",
+    "verification": "本轮未取得可读正文，仅登记官方入口"
+  },
+  {
+    "id": "S19",
+    "title": "北京证券交易所",
+    "url": "https://www.bse.cn/",
+    "scope": "北交所规则入口；本轮页面未返回可读正文，未核实具体条款。不套用沪深板块限制。",
+    "reviewed": "2026-12-02",
+    "verification": "本轮未取得可读正文，仅登记官方入口"
+  }
+]

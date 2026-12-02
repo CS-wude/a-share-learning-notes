@@ -1,0 +1,266 @@
+[
+  {
+    "slug": "basics",
+    "title": "市场基础与制度",
+    "items": [
+      {
+        "text": "股票、指数与 ETF",
+        "link": "/learn/basics/ownership"
+      },
+      {
+        "text": "竞价、委托与成交",
+        "link": "/learn/basics/orders"
+      },
+      {
+        "text": "板块规则、T+1 与涨跌幅",
+        "link": "/learn/basics/rules"
+      },
+      {
+        "text": "复权、分红与交易成本",
+        "link": "/learn/basics/adjustment"
+      }
+    ]
+  },
+  {
+    "slug": "industry",
+    "title": "宏观、需求与行业",
+    "items": [
+      {
+        "text": "利率、流动性与市场环境",
+        "link": "/learn/industry/macro"
+      },
+      {
+        "text": "市场需求到订单、收入和利润",
+        "link": "/learn/industry/demand"
+      },
+      {
+        "text": "产业链、供需与行业周期",
+        "link": "/learn/industry/chain"
+      },
+      {
+        "text": "行业地位与交易地位",
+        "link": "/learn/industry/position"
+      }
+    ]
+  },
+  {
+    "slug": "fundamentals",
+    "title": "公司、财务与估值",
+    "items": [
+      {
+        "text": "商业模式与竞争优势",
+        "link": "/learn/fundamentals/business"
+      },
+      {
+        "text": "三张报表与利润质量",
+        "link": "/learn/fundamentals/statements"
+      },
+      {
+        "text": "估值、预期差与安全边际",
+        "link": "/learn/fundamentals/valuation"
+      },
+      {
+        "text": "公告、治理与财务风险",
+        "link": "/learn/fundamentals/redflags"
+      }
+    ]
+  },
+  {
+    "slug": "themes",
+    "title": "题材与板块",
+    "items": [
+      {
+        "text": "题材、催化与证据链",
+        "link": "/learn/themes/catalyst"
+      },
+      {
+        "text": "板块强度、广度与持续性",
+        "link": "/learn/themes/strength"
+      },
+      {
+        "text": "主线、支线、轮动与补涨",
+        "link": "/learn/themes/rotation"
+      },
+      {
+        "text": "预期差、兑现与题材证伪",
+        "link": "/learn/themes/expectation"
+      }
+    ]
+  },
+  {
+    "slug": "sentiment",
+    "title": "市场情绪",
+    "items": [
+      {
+        "text": "涨跌家数、赚钱与亏钱效应",
+        "link": "/learn/sentiment/breadth"
+      },
+      {
+        "text": "冰点、修复、高潮与退潮",
+        "link": "/learn/sentiment/cycle"
+      },
+      {
+        "text": "分歧、一致与弱转强",
+        "link": "/learn/sentiment/divergence"
+      },
+      {
+        "text": "连板梯队、晋级率与溢价",
+        "link": "/learn/sentiment/ladder"
+      }
+    ]
+  },
+  {
+    "slug": "leaders",
+    "title": "个股地位与龙头",
+    "items": [
+      {
+        "text": "龙头、先锋、中军与容量",
+        "link": "/learn/leaders/leader"
+      },
+      {
+        "text": "跟风小弟与补涨候选",
+        "link": "/learn/leaders/follower"
+      },
+      {
+        "text": "老龙头、反抽与二波",
+        "link": "/learn/leaders/oldleader"
+      },
+      {
+        "text": "市场地位怎样影响筹码研究",
+        "link": "/learn/leaders/statuschips"
+      }
+    ]
+  },
+  {
+    "slug": "chips",
+    "title": "筹码与价格分布",
+    "items": [
+      {
+        "text": "总市值、流通盘与自由流通",
+        "link": "/learn/chips/float"
+      },
+      {
+        "text": "票价分布、成交分布与筹码分布",
+        "link": "/learn/chips/distribution"
+      },
+      {
+        "text": "套牢盘、获利盘与成本锚定",
+        "link": "/learn/chips/overhang"
+      },
+      {
+        "text": "解禁、减持、质押与股东披露",
+        "link": "/learn/chips/unlock"
+      }
+    ]
+  },
+  {
+    "slug": "price",
+    "title": "量价、换手与股性",
+    "items": [
+      {
+        "text": "放量、缩量与量价位置",
+        "link": "/learn/price/volume"
+      },
+      {
+        "text": "换手充分：怎样成为可检验命题",
+        "link": "/learn/price/turnover"
+      },
+      {
+        "text": "放量冲高回落：洗盘还是出货",
+        "link": "/learn/price/reversal"
+      },
+      {
+        "text": "股性、涨停基因与连板基因",
+        "link": "/learn/price/character"
+      }
+    ]
+  },
+  {
+    "slug": "patterns",
+    "title": "连板与交易模式",
+    "items": [
+      {
+        "text": "首板、打板、回封与成交",
+        "link": "/learn/patterns/firstboard"
+      },
+      {
+        "text": "4 进 5、5 进 6与高位接力",
+        "link": "/learn/patterns/fourfive"
+      },
+      {
+        "text": "反核战法与恐慌修复",
+        "link": "/learn/patterns/counterpanic"
+      },
+      {
+        "text": "反包、断板修复与模式边界",
+        "link": "/learn/patterns/rebound"
+      }
+    ]
+  },
+  {
+    "slug": "risk",
+    "title": "风险、纪律与心理",
+    "items": [
+      {
+        "text": "仓位与风险预算",
+        "link": "/learn/risk/budget"
+      },
+      {
+        "text": "相关性、分散与集中风险",
+        "link": "/learn/risk/diversification"
+      },
+      {
+        "text": "回撤、止损与本金保护",
+        "link": "/learn/risk/drawdown"
+      },
+      {
+        "text": "交易纪律、自律与认知偏差",
+        "link": "/learn/risk/discipline"
+      }
+    ]
+  },
+  {
+    "slug": "system",
+    "title": "交易系统与验证",
+    "items": [
+      {
+        "text": "交易系统：环境、入场、失效和退出",
+        "link": "/learn/system/system"
+      },
+      {
+        "text": "胜率、盈亏比与期望值",
+        "link": "/learn/system/expectancy"
+      },
+      {
+        "text": "未来函数、幸存者偏差与过拟合",
+        "link": "/learn/system/bias"
+      },
+      {
+        "text": "回测中的成交、成本与容量",
+        "link": "/learn/system/execution"
+      }
+    ]
+  },
+  {
+    "slug": "practice",
+    "title": "复盘、案例与持续学习",
+    "items": [
+      {
+        "text": "盘前、盘后与周月复盘",
+        "link": "/learn/practice/review"
+      },
+      {
+        "text": "收益归因与基准比较",
+        "link": "/learn/practice/attribution"
+      },
+      {
+        "text": "信息检索、来源与反证",
+        "link": "/learn/practice/research"
+      },
+      {
+        "text": "从学习到模拟：何时修改系统",
+        "link": "/learn/practice/roadmap"
+      }
+    ]
+  }
+]
