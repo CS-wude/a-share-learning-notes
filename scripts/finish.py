@@ -173,7 +173,7 @@ npm test
 
 编辑 `scripts/content.py` 后运行 `python3 scripts/build_content.py` 生成核心笔记与目录；案例源为 `scripts/build_cases.py`。其他页面可直接编辑。生成后的 Markdown 已提交，GitHub 阅读不依赖构建。
 
-GitHub Actions 执行内容检查、模拟实验与站点构建后部署 Pages。部署目标是 GitHub Pages 项目站点；不能把静态托管当成后端数据库。
+GitHub Actions 执行内容检查、模拟实验、站点构建与浏览器测试后部署 Pages。部署目标是 GitHub Pages 项目站点；不能把静态托管当成后端数据库。
 
 依赖说明：VitePress 1.6.4 的默认 Vite 5 依赖使用经构建与浏览器测试的 Vite 6.4.6 override，以处理旧依赖安全公告。具体版本由 lockfile 固定，更新时重跑测试。
 
@@ -234,6 +234,8 @@ jobs:
       - run: npm ci
       - run: npm run check
       - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npm test
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'
         with:
